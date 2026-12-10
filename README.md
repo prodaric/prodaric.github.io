@@ -1,59 +1,19 @@
 # Prodaric
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![.NET](https://img.shields.io/badge/.NET-8.0-512BD4?logo=dotnet)](https://dotnet.microsoft.com/)
-[![React](https://img.shields.io/badge/React-18-61DAFB?logo=react)](https://react.dev/)
+Sitio OSS de la marca Prodaric: [https://prodaric.github.io/](https://prodaric.github.io/).
 
-**The Property Intelligence Platform**
+## Qué es cada cosa
 
-Open-source PropTech platform transforming real estate management through intelligent software architecture, data analytics, and automation.
+| Pieza | Rol |
+| --- | --- |
+| **Prodaric** | Marca. The Productivity Framework. |
+| **prodaric-framework** | Framework de desarrollo. Código en [prodaric/prodaric-framework](https://github.com/prodaric/prodaric-framework). |
+| **ProdaricOS** | Distribución Fedora para empresas. No es el framework. Código en [prodaric/ProdaricOS](https://github.com/prodaric/ProdaricOS). |
 
-## 🏗️ Core Products
+## Repositorio DNF
 
-| Product | Description | Repository |
-|---------|-------------|------------|
-| **[Prodaric Core](https://github.com/prodaric/Prodaric)** | Foundation platform with APIs, auth, multi-tenancy | Main |
-| **[Prodaric Lease](https://github.com/prodaric/Lease)** | Lease lifecycle and contract management | In Development |
-| **[Prodaric Invest](https://github.com/prodaric/Invest)** | Investment analysis and ROI calculations | Planned |
-| **[Prodaric Market](https://github.com/prodaric/Market)** | Property marketplace for buy/sell/rent | Planned |
-| **[Prodaric Manage](https://github.com/prodaric/Manage)** | Property operations and maintenance | Planned |
-| **[Prodaric Analytics](https://github.com/prodaric/Analytics)** | Business intelligence and reporting | Planned |
+Índice de paquetes ProdaricOS: [https://prodaric.github.io/ProdaricOS/](https://prodaric.github.io/ProdaricOS/).
 
-## 🚀 Quick Start
+## Licencia
 
-```bash
-# Clone the repository
-git clone https://github.com/prodaric/Prodaric.git
-cd Prodaric
-
-# Using Docker (recommended)
-docker-compose up -d
-
-# Access the application
-open http://localhost:5000
-```
-
-## 📚 Documentation
-
-- [Architecture](docs/ARCHITECTURE.md) - System design and technical architecture
-- [Roadmap](ROADMAP.md) - Public roadmap and release timeline
-- [Contributing](CONTRIBUTING.md) - Contribution guidelines
-- [API Documentation](https://api.prodaric.dev) - API reference (coming soon)
-
-## 🤝 Contributing
-
-We welcome contributions! Please read our [Contributing Guide](CONTRIBUTING.md) to get started.
-
-## 📄 License
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
-
-## 💬 Community
-
-- [GitHub Discussions](https://github.com/orgs/prodaric/discussions) - Q&A and community discussions
-- [Issues](https://github.com/prodaric/Prodaric/issues) - Bug reports and feature requests
-- Email: [neftali@coderic.org](mailto:neftali@coderic.org)
-
----
-
-**Building the future of PropTech, together.** 🏢
+Véase [LICENSE](LICENSE).

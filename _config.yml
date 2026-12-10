@@ -2,23 +2,14 @@
 # Site
 
 title: Prodaric
-url: ""
-baseurl: "/Prodaric"
-google_analytics_key: UA-138496171-1
-google_maps_javascript_api_key: AIzaSyDzKo2mOdmX99Og6hUtfZvZp3vJx9c_yI4
+description: "Software libre de la marca Prodaric: framework y ProdaricOS"
+url: "https://prodaric.github.io"
+baseurl: ""
 disqus_shortname:
 
 logo: /images/logo.png
 tagline: The Productivity Framework
 
-author:
-  name: Neftalí Yagua
-  email: despacho@neftaliyagua.com
-  twitter: NeftaliYagua
-facebook:
-  app_id: 3191657556  83112
-#  publisher: 1234
-#  admins: 1234
 twitter:
   username: Prodaric
   card: summary

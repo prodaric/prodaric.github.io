@@ -1,36 +1,12 @@
-- name: Documentation
-  link: /../docs/
-  new_window: false
+- name: Framework
+  link: https://github.com/prodaric/prodaric-framework
+  new_window: true
   highlight: false
-- name: Architecture
-  link: /architecture/
-  new_window: false
+- name: ProdaricOS
+  link: https://github.com/prodaric/ProdaricOS
+  new_window: true
   highlight: false
-- name: Engineering
-  link: /engineering/
+- name: Repositorio DNF
+  link: https://prodaric.github.io/ProdaricOS/
   new_window: false
-  highlight: false
-- name: Third-party
-  link: /3rdparty/
-  new_window: false
-  highlight: false
-- name: Blog
-  link: /blog/
-  new_window: false
-  highlight: false
-- name: About
-  link: /about/
-  new_window: false
-  highlight: false
-- name: Contact
-  link: /contact/
-  new_window: false
-  highlight: false
-#- name: Login
-#  link: /
-#  new_window: true
-#  highlight: false
-#- name: Sign Up
-#  link: /
-#  new_window: true
-#  highlight: true
+  highlight: true
