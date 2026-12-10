@@ -18,4 +18,4 @@ Framework de desarrollo sobre el que se construyen las aplicaciones cliente de l
 Distribución Fedora para empresas. Ediciones Hub, Kiosk, Server y Cloud. No es el framework.
 
 - [Código en GitHub](https://github.com/prodaric/ProdaricOS)
-- [Índice DNF](https://prodaric.github.io/prodaricos-packages/) ([prodaric/prodaricos-packages](https://github.com/prodaric/prodaricos-packages))
+- [Índice DNF](https://prodaric.github.io/prodaric-packages/) ([prodaric/prodaric-packages](https://github.com/prodaric/prodaric-packages))

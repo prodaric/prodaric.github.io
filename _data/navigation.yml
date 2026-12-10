@@ -7,6 +7,6 @@
   new_window: true
   highlight: false
 - name: Repositorio DNF
-  link: https://prodaric.github.io/prodaricos-packages/
+  link: https://prodaric.github.io/prodaric-packages/
   new_window: false
   highlight: true

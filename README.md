@@ -12,7 +12,7 @@ Sitio OSS de la marca Prodaric: [https://prodaric.github.io/](https://prodaric.g
 
 ## Repositorio DNF
 
-Índice de paquetes ProdaricOS: [https://prodaric.github.io/prodaricos-packages/](https://prodaric.github.io/prodaricos-packages/) ([prodaric/prodaricos-packages](https://github.com/prodaric/prodaricos-packages)).
+Índice de paquetes ProdaricOS: [https://prodaric.github.io/prodaric-packages/](https://prodaric.github.io/prodaric-packages/) ([prodaric/prodaric-packages](https://github.com/prodaric/prodaric-packages)).
 
 ## Licencia
 
