@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% if page.title %}{{ page.title }} · {% endif %}{{ site.title }}</title>
+  <meta name="description" content="{{ site.description }}">
+  <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+</head>
+<body>
+  <header>
+    <p><a href="{{ '/' | relative_url }}">{{ site.title }}</a></p>
+    <nav>
+      <a href="https://github.com/prodaric/prodaric-framework">Framework</a>
+      <a href="https://github.com/prodaric/ProdaricOS">ProdaricOS</a>
+      <a href="https://prodaric.github.io/ProdaricOS/">Repositorio DNF</a>
+    </nav>
+  </header>
+  <main>
+    {{ content }}
+  </main>
+</body>
+</html>

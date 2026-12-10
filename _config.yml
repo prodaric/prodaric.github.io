@@ -5,11 +5,12 @@ url: "https://prodaric.github.io"
 baseurl: ""
 tagline: The Productivity Framework
 
-remote_theme: Coderic/jekyll-theme-coderic
+theme: minima
 
 plugins:
   - jekyll-feed
   - jekyll-sitemap
+  - jekyll-seo-tag
 
 markdown: kramdown
 permalink: pretty
