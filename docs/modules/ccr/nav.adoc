@@ -1,2 +1,0 @@
-* Prodaric CCR
-** xref:index.adoc[]

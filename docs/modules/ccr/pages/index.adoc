@@ -1,4 +1,0 @@
-= CCR: Continuity of Care Record
-:navtitle: Descripción General
-
-TODO

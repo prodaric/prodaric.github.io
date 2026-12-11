@@ -1,2 +1,0 @@
-* Prodaric CMS
-** xref:index.adoc[]

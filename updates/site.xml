@@ -8,7 +8,5 @@
    <category-def name="erp" label="Prodaric ERP"/>
    <category-def name="scm" label="Prodaric SCM"/>
    <category-def name="hrm" label="Prodaric hrm"/>
-   <category-def name="ccr" label="Prodaric CCR"/>
    <category-def name="lcm" label="Prodaric LCM"/>
-   <category-def name="cms" label="Prodaric CMS"/>
 </site>

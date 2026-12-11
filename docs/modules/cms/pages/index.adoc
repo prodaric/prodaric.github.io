@@ -1,4 +1,0 @@
-= CMS: Supply Chain Management
-:navtitle: Descripción General
-
-TODO
